@@ -669,41 +669,43 @@ graph TD
 
 ```mermaid
 gantt
-    title Development Timeline
-    dateFormat  YYYY-MM-DD
-    section Foundation
-    Project Setup           :done,    des1, 2024-01-01, 7d
-    Database Design        :done,    des2, 2024-01-08, 7d
-    Authentication         :done,    des3, 2024-01-15, 7d
-    UI Components          :done,    des4, 2024-01-22, 7d
+    title Kulhad Chai Development Timeline
+    dateFormat YYYY-MM-DD
     
-    section Core Features
-    Customer Portal        :done,    core1, 2024-01-29, 14d
-    Admin Dashboard        :done,    core2, 2024-02-12, 14d
-    Order Processing       :done,    core3, 2024-02-26, 7d
+    section Phase 1: Foundation
+    Project Setup              :done,    setup,    2025-09-15, 7d
+    Database Design           :done,    db,       2025-09-22, 7d
+    Authentication            :done,    auth,     2025-09-29, 7d
+    UI Components             :done,    ui,       2025-10-06, 7d
     
-    section Billing
-    Invoice System         :done,    bill1, 2024-03-04, 10d
-    Payment Tracking       :done,    bill2, 2024-03-14, 7d
-    Payment Gateway        :active,  bill3, 2024-03-21, 14d
+    section Phase 2: Core Features
+    Customer Portal           :done,    portal,   2025-10-14, 14d
+    Admin Dashboard           :done,    admin,    2025-10-28, 14d
+    Order Processing          :done,    orders,   2025-11-11, 7d
     
-    section Advanced
-    Customer Management    :         adv1, 2024-04-04, 10d
-    Inventory System       :         adv2, 2024-04-14, 14d
-    Analytics & Reports    :         adv3, 2024-04-28, 14d
-    Notifications          :         adv4, 2024-05-12, 7d
+    section Phase 3: Billing
+    Invoice System            :done,    invoice,  2025-11-11, 10d
+    Payment Tracking          :done,    payment,  2025-11-21, 7d
+    Payment Gateway           :active,  gateway,  2025-11-28, 14d
     
-    section Enhancements
-    Multi-Language         :         enh1, 2024-05-19, 10d
-    Kitchen Display        :         enh2, 2024-05-29, 10d
-    Staff Management       :         enh3, 2024-06-08, 14d
-    Marketing Features     :         enh4, 2024-06-22, 14d
+    section Phase 4: Advanced
+    Customer Management       :         custmgmt, 2025-12-09, 7d
+    Inventory System          :         invmgmt,  2025-12-16, 7d
+    Analytics & Reports       :         analytics,2025-12-23, 7d
+    Notifications             :         notif,    2025-12-30, 7d
     
-    section Optimization
-    Performance            :         opt1, 2024-07-06, 7d
-    SEO & Marketing        :         opt2, 2024-07-13, 7d
-    Testing & Quality      :         opt3, 2024-07-20, 14d
-    DevOps Setup           :         opt4, 2024-08-03, 7d
+    section Phase 5: Enhancements
+    Multi-Language            :         i18n,     2026-01-06, 7d
+    Kitchen Display           :         kitchen,  2026-01-13, 7d
+    Staff Management          :         staff,    2026-01-20, 7d
+    Marketing Features        :         market,   2026-01-27, 7d
+    
+    section Phase 6: Optimization
+    Performance Optimization  :         perf,     2026-02-03, 14d
+    SEO & Marketing           :         seo,      2026-02-17, 14d
+    Testing & Quality         :         test,     2026-03-03, 28d
+    DevOps Setup              :         devops,   2026-03-31, 14d
+    Launch Preparation        :         launch,   2026-04-14, 17d
 ```
 
 ---
